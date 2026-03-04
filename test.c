@@ -1,20 +1,3 @@
-/*
-* Copyright (c) Dish Technologies
-* All Rights Reserved
-* Confidential Property of Dish Technologies
-*
-* THE MATERIAL CONTAINED HEREIN MAY ONLY BE USED SUBJECT TO AN EXECUTED
-* AGREEMENT BETWEEN THE USER AND DISH TECHNOLOGIES
-* DISCLOSURE OF THIS MATERIAL IS STRICTLY PROHIBITED EXCEPT SUBJECT TO
-* THE TERMS OF SUCH AN AGREEMENT.
-*/
-/**
-* \file   error_detection.c
-* \author Rakesh Ramesh
-* \date   01-12-2026
-*
-* \brief  player health error detection
-*/
 #include <pthread.h>
 
 #include "player_health.h"
